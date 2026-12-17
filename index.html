@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102d21" />
+    <title>Priya Mushroom Farm | Fresh Mushrooms, Spawn & Growing Kits</title>
+    <meta
+      name="description"
+      content="Explore Oyster, Milky and Button Mushrooms, mushroom spawn and growing kits from Priya Mushroom Farm. Enquire directly through WhatsApp or call us."
+    />
+    <meta
+      name="keywords"
+      content="Priya Mushroom Farm, fresh mushrooms, oyster mushroom, milky mushroom, button mushroom, mushroom spawn, mushroom growing kits"
+    />
+    <meta name="author" content="Priya Mushroom Farm" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Priya Mushroom Farm | Naturally Better"
+    />
+    <meta
+      property="og:description"
+      content="Fresh mushrooms, quality spawn and growing kits. Contact Priya Mushroom Farm."
+    />
+    <meta property="og:image" content="assets/priya-mushroom-farm-logo.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Replace this canonical URL and the sitemap URL with your final Vercel URL or custom domain before launch. -->
+    <link rel="canonical" href="https://YOUR-VERCEL-SITE.vercel.app/" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/priya-mushroom-farm-logo.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              forest: '#102d21',
+              leaf: '#2f7048',
+              lime: '#c9e69a',
+              paper: '#f5f4ec'
+            },
+            fontFamily: {
+              sans: ['DM Sans', 'sans-serif'],
+              display: ['Playfair Display', 'serif']
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Priya Mushroom Farm",
+        "url": "https://YOUR-VERCEL-SITE.vercel.app/",
+        "logo": "https://YOUR-VERCEL-SITE.vercel.app/assets/priya-mushroom-farm-logo.png",
+        "description": "Fresh mushrooms, mushroom spawn and growing kits.",
+        "telephone": "+91-7061433010",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-7061433010",
+          "contactType": "sales",
+          "availableLanguage": ["English", "Hindi"]
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Priya Mushroom Farm",
+        "url": "https://YOUR-VERCEL-SITE.vercel.app/",
+        "inLanguage": "en"
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Premium Mushroom Loading Screen -->
+    <div
+      id="pageLoader"
+      class="fixed inset-0 z-[99999] flex flex-col items-center justify-center bg-[#102d21] transition-all duration-700"
+    >
+      <!-- Background glow -->
+      <div
+        class="absolute w-72 h-72 rounded-full bg-[#2f7048]/20 blur-[90px]"
+      ></div>
+
+      <!-- Mushroom animation -->
+      <div class="relative z-10 flex items-end justify-center gap-3 h-32">
+        <!-- Small mushroom -->
+        <div class="mushroom mushroom-small">
+          <div class="mushroom-cap"></div>
+          <div class="mushroom-stem"></div>
+        </div>
+
+        <!-- Big mushroom -->
+        <div class="mushroom mushroom-big">
+          <div class="mushroom-cap"></div>
+          <div class="mushroom-stem"></div>
+        </div>
+
+        <!-- Medium mushroom -->
+        <div class="mushroom mushroom-medium">
+          <div class="mushroom-cap"></div>
+          <div class="mushroom-stem"></div>
+        </div>
+      </div>
+
+      <!-- Brand -->
+      <div class="relative z-10 mt-10 text-center">
+        <h2 class="font-display text-3xl sm:text-4xl text-white tracking-wide">
+          PRIYA <span class="text-[#c9e69a]">MUSHROOM</span>
+        </h2>
+
+        <p class="mt-1 text-xs tracking-[5px] text-[#c9e69a]/80">FARM</p>
+
+        <p class="mt-7 text-sm text-white/60 tracking-widest">
+          GROWING SOMETHING NATURAL
+        </p>
+      </div>
+
+      <!-- Loading bar -->
+      <div
+        class="relative z-10 mt-8 w-48 h-[3px] overflow-hidden rounded-full bg-white/15"
+      >
+        <div
+          class="loading-progress h-full w-1/2 rounded-full bg-[#c9e69a]"
+        ></div>
+      </div>
+
+      <p class="relative z-10 mt-3 text-[10px] tracking-[3px] text-white/40">
+        PLEASE WAIT...
+      </p>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="topline">
+      <span>FRESH MUSHROOMS</span><i></i><span>QUALITY SPAWN</span><i></i
+      ><span>GROWING KITS</span>
+    </div>
+
+    <header class="site-header" id="header">
+      <div class="nav-wrap">
+        <a class="brand" href="#home" aria-label="Priya Mushroom Farm home">
+          <img
+            src="assets/priya-mushroom-farm-logo.png"
+            alt="Priya Mushroom Farm logo"
+          />
+          <span><b>Priya</b><small>MUSHROOM FARM</small></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#about">Our Story</a
+          ><a href="#products">Products</a>
+          <a href="#cultivation">Cultivation</a><a href="#gallery">Gallery</a
+          ><a href="#faq">FAQs</a>
+        </nav>
+        <a
+          class="nav-cta"
+          href="https://wa.me/917061433010?text=Hello%20Priya%20Mushroom%20Farm%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+          target="_blank"
+          rel="noopener"
+          >Enquire Now <i data-lucide="arrow-up-right"></i
+        ></a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <a href="#home">Home</a><a href="#about">Our Story</a
+        ><a href="#products">Products</a> <a href="#cultivation">Cultivation</a
+        ><a href="#gallery">Gallery</a><a href="#faq">FAQs</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 01 Hero -->
+      <section class="hero" id="home">
+        <div class="hero-photo"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-ring"></div>
+        <div class="hero-inner page-width">
+          <div class="hero-copy reveal">
+            <div class="eyebrow light">
+              <span class="eyebrow-line"></span> A FARM-TO-YOU EXPERIENCE
+            </div>
+            <h1>Rooted in Nature.<br /><em>Grown with Care.</em></h1>
+            <p>
+              Explore fresh mushrooms, mushroom spawn and growing kits from
+              Priya Mushroom Farm. Find the right products for your kitchen or
+              cultivation journey.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-lime" href="#products"
+                >Explore Products <i data-lucide="arrow-up-right"></i
+              ></a>
+              <a
+                class="button button-outline"
+                href="https://wa.me/917061433010"
+                target="_blank"
+                rel="noopener"
+                ><i data-lucide="message-circle"></i> Talk on WhatsApp</a
+              >
+            </div>
+            <div class="hero-meta">
+              <span><i data-lucide="sprout"></i> Mushroom varieties</span
+              ><span><i data-lucide="package"></i> Spawn & growing kits</span>
+            </div>
+          </div>
+          <a class="scroll-cue" href="#about"
+            ><span>SCROLL TO EXPLORE</span><i data-lucide="arrow-down"></i
+          ></a>
+        </div>
+      </section>
+
+      <!-- 02 Marquee -->
+      <div
+        class="marquee-band"
+        aria-label="Fresh mushrooms, quality spawn, growing kits"
+      >
+        <div class="marquee-track">
+          <span>FRESH MUSHROOMS</span><b>✳</b><span>QUALITY SPAWN</span><b>✳</b
+          ><span>GROWING KITS</span><b>✳</b><span>GROWN WITH CARE</span><b>✳</b
+          ><span>FRESH MUSHROOMS</span><b>✳</b><span>QUALITY SPAWN</span><b>✳</b
+          ><span>GROWING KITS</span><b>✳</b><span>GROWN WITH CARE</span><b>✳</b>
+        </div>
+      </div>
+
+      <!-- 03 Intro / about -->
+      <section class="section section-paper" id="about">
+        <div class="page-width split-layout">
+          <div class="about-visual reveal-left">
+            <div class="about-image image-zoom">
+              <img
+                src="assets/Hanging Oyster Mushroom Farm.png"
+                alt="Fresh cultivated mushrooms"
+                loading="lazy"
+              />
+            </div>
+            <div class="image-note">
+              <i data-lucide="leaf"></i
+              ><span
+                ><b>Nature inspired</b
+                ><small>Products for everyday use and cultivation</small></span
+              >
+            </div>
+            <div class="outline-stamp">
+              PRIYA<br /><small>MUSHROOM FARM</small>
+            </div>
+          </div>
+          <div class="about-copy reveal-right">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> ABOUT OUR FARM
+            </div>
+            <h2 class="section-title">
+              A passion for mushrooms.<br /><em>A commitment to care.</em>
+            </h2>
+            <p>
+              Welcome to Priya Mushroom Farm. We bring together a selection of
+              fresh mushroom varieties and cultivation products for mushroom
+              lovers, home growers and farmers.
+            </p>
+            <p>
+              Explore Oyster, Milky and Button Mushrooms, along with mushroom
+              spawn and growing kits. Contact us directly to ask about current
+              availability, pricing and product details.
+            </p>
+            <a class="text-link" href="#contact"
+              >Get to know us <i data-lucide="arrow-up-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Product intro -->
+      <section class="section section-white" id="products">
+        <div class="page-width">
+          <div class="section-heading reveal">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-line"></span> OUR COLLECTION
+              </div>
+              <h2 class="section-title">Explore the <em>goodness.</em></h2>
+            </div>
+            <p>
+              Discover our mushroom varieties and cultivation essentials. Choose
+              a product to start a direct enquiry with our farm.
+            </p>
+          </div>
+          <div
+            class="filter-row reveal"
+            role="group"
+            aria-label="Filter products"
+          >
+            <button class="filter-btn active" data-filter="all">
+              All Products
+            </button>
+            <button class="filter-btn" data-filter="fresh">
+              Fresh Mushrooms
+            </button>
+            <button class="filter-btn" data-filter="spawn">
+              Mushroom Spawn
+            </button>
+            <button class="filter-btn" data-filter="kits">Growing Kits</button>
+          </div>
+          <div class="product-grid">
+            <article class="product-card reveal" data-category="fresh">
+              <div class="product-image">
+                <img
+                  src="assets/PhotoshopExtension_Image.png"
+                  alt="Oyster mushrooms"
+                  loading="lazy"
+                /><span>FRESH MUSHROOM</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">01 / FRESH PRODUCE</div>
+                <h3>Oyster Mushroom</h3>
+                <p>
+                  Fresh Oyster Mushrooms for a variety of delicious home-cooked
+                  dishes.
+                </p>
+                <div class="product-bottom">
+                  <b>₹150 <small class="unit-note">/per kg</small></b
+                  ><button
+                    class="product-enquire"
+                    data-product="Oyster Mushroom"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="fresh">
+              <div class="product-image">
+                <img
+                  src="assets/milky.jpg"
+                  alt="Milky mushrooms"
+                  loading="lazy"
+                /><span>FRESH MUSHROOM</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">02 / FRESH PRODUCE</div>
+                <h3>Milky Mushroom</h3>
+                <p>
+                  A firm-textured mushroom variety for curries and everyday
+                  recipes.
+                </p>
+                <div class="product-bottom">
+                  <b>₹220 <small class="unit-nte">/per kg</small></b
+                  ><button
+                    class="product-enquire"
+                    data-product="Milky Mushroom"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="fresh">
+              <div class="product-image">
+                <img
+                  src="assets/PhotoshopExtension_Image (1).png"
+                  alt="Button mushrooms"
+                  loading="lazy"
+                /><span>FRESH MUSHROOM</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">03 / FRESH PRODUCE</div>
+                <h3>Button Mushroom</h3>
+                <p>
+                  A versatile mushroom for pizza, pasta, soups and other dishes.
+                </p>
+                <div class="product-bottom">
+                  <b>₹250 <small class="unit-note">/per kg</small></b
+                  ><button
+                    class="product-enquire"
+                    data-product="Button Mushroom"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="spawn">
+              <div class="product-image">
+                <img
+                  src="assets/PhotoshopExtension_Image (2).png"
+                  alt="Oyster mushroom spawn"
+                  loading="lazy"
+                /><span>CULTIVATION</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">04 / MUSHROOM SPAWN</div>
+                <h3>Oyster Mushroom Spawn</h3>
+                <p>
+                  Oyster mushroom spawn for cultivation enquiries. Ask us about
+                  availability.
+                </p>
+                <div class="product-bottom">
+                  <b class="price-enquiry">Price on enquiry</b
+                  ><button
+                    class="product-enquire"
+                    data-product="Oyster Mushroom Spawn"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="spawn">
+              <div class="product-image">
+                <img
+                  src="assets/PhotoshopExtension_Image (2).png"
+                  alt="Milky mushroom spawn"
+                  loading="lazy"
+                /><span>CULTIVATION</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">05 / MUSHROOM SPAWN</div>
+                <h3>Milky Mushroom Spawn</h3>
+                <p>
+                  Milky mushroom spawn for growers. Contact us for product
+                  details.
+                </p>
+                <div class="product-bottom">
+                  <b class="price-enquiry">Price on enquiry</b
+                  ><button
+                    class="product-enquire"
+                    data-product="Milky Mushroom Spawn"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="spawn">
+              <div class="product-image">
+                <img
+                  src="assets/PhotoshopExtension_Image (2).png"
+                  alt="Button mushroom spawn"
+                  loading="lazy"
+                /><span>CULTIVATION</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">06 / MUSHROOM SPAWN</div>
+                <h3>Button Mushroom Spawn</h3>
+                <p>
+                  Button mushroom spawn for cultivation enquiries and product
+                  information.
+                </p>
+                <div class="product-bottom">
+                  <b class="price-enquiry">Price on enquiry</b
+                  ><button
+                    class="product-enquire"
+                    data-product="Button Mushroom Spawn"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card reveal" data-category="kits">
+              <div class="product-image">
+                <img
+                  src="assets/bag.jpg"
+                  alt="Mushroom growing kit"
+                  loading="lazy"
+                /><span>GROWING KIT</span>
+              </div>
+              <div class="product-info">
+                <div class="product-index">07 / GROWING KIT</div>
+                <h3>Mushroom Growing Kit</h3>
+                <p>
+                  Explore available mushroom growing kits and ask about the
+                  options.
+                </p>
+                <div class="product-bottom">
+                  <b class="price-enquiry">Price on enquiry</b
+                  ><button
+                    class="product-enquire"
+                    data-product="Mushroom Growing Kit"
+                  >
+                    Enquire <i data-lucide="arrow-up-right"></i>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Why choose -->
+      <section class="section section-paper">
+        <div class="page-width">
+          <div class="center-heading reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> THE PRIYA APPROACH
+            </div>
+            <h2 class="section-title">
+              Good products. <em>Clear conversations.</em>
+            </h2>
+            <p>
+              We make it easy to explore products and speak directly with our
+              farm.
+            </p>
+          </div>
+          <div class="benefit-grid">
+            <div class="benefit-card reveal">
+              <div class="benefit-icon"><i data-lucide="layers"></i></div>
+              <h3>Product Variety</h3>
+              <p>
+                Explore fresh mushroom varieties, spawn and growing kits in one
+                place.
+              </p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon"><i data-lucide="badge-check"></i></div>
+              <h3>Quality Focus</h3>
+              <p>
+                We aim to provide product information clearly and help you make
+                an informed enquiry.
+              </p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon">
+                <i data-lucide="messages-square"></i>
+              </div>
+              <h3>Direct Enquiry</h3>
+              <p>
+                Ask about current availability and pricing directly through
+                WhatsApp or phone.
+              </p>
+            </div>
+            <div class="benefit-card reveal">
+              <div class="benefit-icon"><i data-lucide="sprout"></i></div>
+              <h3>For Every Grower</h3>
+              <p>
+                Product options for mushroom enthusiasts, beginners and
+                cultivation businesses.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 Spawn feature -->
+      <section class="feature-dark section">
+        <div class="page-width feature-layout">
+          <div class="feature-copy reveal-left">
+            <div class="eyebrow light">
+              <span class="eyebrow-line"></span> FOR CULTIVATORS
+            </div>
+            <h2 class="section-title">Make room for <em>what grows.</em></h2>
+            <p>
+              Interested in mushroom cultivation? Explore spawn options and
+              contact us to discuss the variety, availability and details that
+              suit your requirements.
+            </p>
+            <ul class="check-list">
+              <li><i data-lucide="check"></i> Oyster Mushroom Spawn</li>
+              <li><i data-lucide="check"></i> Milky Mushroom Spawn</li>
+              <li><i data-lucide="check"></i> Button Mushroom Spawn</li>
+            </ul>
+            <button
+              class="button button-lime"
+              data-enquire="Mushroom Spawn Collection"
+            >
+              Ask About Spawn <i data-lucide="arrow-up-right"></i>
+            </button>
+          </div>
+          <div class="feature-photo image-zoom reveal-right">
+            <img
+              src="assets/PhotoshopExtension_Image (2).png"
+              alt="Mushroom cultivation"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 Growing kits -->
+      <section class="section section-white">
+        <div class="page-width split-layout reverse-mobile">
+          <div class="about-visual reveal-left">
+            <div class="about-image image-zoom">
+              <img
+                src="assets/bag.jpg"
+                alt="Growing kit inspiration"
+                loading="lazy"
+              />
+            </div>
+            <div class="image-note">
+              <i data-lucide="package-check"></i
+              ><span
+                ><b>Growing kits</b
+                ><small>Ask about available options</small></span
+              >
+            </div>
+          </div>
+          <div class="about-copy reveal-right">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> GROW YOUR OWN
+            </div>
+            <h2 class="section-title">
+              A little space for <em>something growing.</em>
+            </h2>
+            <p>
+              Thinking about growing mushrooms at home or exploring cultivation?
+              Get in touch to ask about our mushroom growing kits and currently
+              available options.
+            </p>
+            <div class="mini-points">
+              <span><i data-lucide="package"></i> Kit availability</span
+              ><span
+                ><i data-lucide="message-circle"></i> Direct product
+                enquiry</span
+              >
+            </div>
+            <button
+              class="button button-dark"
+              data-enquire="Mushroom Growing Kit"
+            >
+              Enquire About Kits <i data-lucide="arrow-up-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 Process -->
+      <section class="section section-paper" id="cultivation">
+        <div class="page-width">
+          <div class="center-heading reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> HOW IT WORKS
+            </div>
+            <h2 class="section-title">From browsing to <em>connecting.</em></h2>
+            <p>
+              A simple way to get product information from Priya Mushroom Farm.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card reveal">
+              <span class="step-number">01</span>
+              <div class="step-icon"><i data-lucide="search"></i></div>
+              <h3>Explore</h3>
+              <p>Browse mushrooms, spawn and growing kits.</p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-number">02</span>
+              <div class="step-icon"><i data-lucide="message-circle"></i></div>
+              <h3>Enquire</h3>
+              <p>Choose a product and send your enquiry on WhatsApp.</p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-number">03</span>
+              <div class="step-icon"><i data-lucide="handshake"></i></div>
+              <h3>Connect</h3>
+              <p>Discuss pricing, availability and product details directly.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09 Gallery -->
+      <section class="section section-white" id="gallery">
+        <div class="page-width">
+          <div class="section-heading reveal">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-line"></span> VISUAL JOURNAL
+              </div>
+              <h2 class="section-title">A closer look at <em>nature.</em></h2>
+            </div>
+            <p>
+              Explore mushroom-inspired visuals. Select any image to view it
+              larger.
+            </p>
+          </div>
+          <div class="gallery-grid">
+            <button
+              class="gallery-item gallery-tall reveal"
+              data-image="assets/PhotoshopExtension_Image.png"
+              aria-label="View mushroom image"
+            >
+              <img
+                src="assets/PhotoshopExtension_Image.png"
+                alt="Mushroom cluster"
+                loading="lazy"
+              /><span>01 / MUSHROOMS</span>
+            </button>
+            <button
+              class="gallery-item reveal"
+              data-image="assets/Rustic Indoor Mushroom Farm.png"
+              aria-label="View mushroom image"
+            >
+              <img
+                src="assets/Rustic Indoor Mushroom Farm.png"
+                alt="Fresh mushroom selection"
+                loading="lazy"
+              /><span>02 / FRESH PRODUCE</span>
+            </button>
+            <button
+              class="gallery-item reveal"
+              data-image="assets/PhotoshopExtension_Image (2).png"
+              aria-label="View mushroom image"
+            >
+              <img
+                src="assets/PhotoshopExtension_Image (2).png"
+                alt="Cultivation inspiration"
+                loading="lazy"
+              /><span>03 / CULTIVATION</span>
+            </button>
+            <button
+              class="gallery-item reveal"
+              data-image="assets/Mushroom Farm Variety Showcase.png"
+              aria-label="View mushroom image"
+            >
+              <img
+                src="assets/Mushroom Farm Variety Showcase.png"
+                alt="Mushroom variety"
+                loading="lazy"
+              /><span>04 / VARIETIES</span>
+            </button>
+            <button
+              class="gallery-item reveal"
+              data-image="assets/Hanging Oyster Mushroom Farm.png"
+              aria-label="View growing inspiration image"
+            >
+              <img
+                src="assets/Hanging Oyster Mushroom Farm.png"
+                alt="Growing inspiration"
+                loading="lazy"
+              /><span>05 / GROWING</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 Knowledge / AEO content -->
+      <section class="section section-paper" id="learn">
+        <div class="page-width">
+          <div class="center-heading reveal">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> LEARN & DISCOVER
+            </div>
+            <h2 class="section-title">Get to know <em>mushrooms.</em></h2>
+            <p>
+              Helpful starting points for anyone interested in mushroom
+              varieties and cultivation.
+            </p>
+          </div>
+          <div class="knowledge-grid">
+            <article class="knowledge-card reveal">
+              <i data-lucide="book-open"></i><span>01 / VARIETIES</span>
+              <h3>What are the common mushroom varieties?</h3>
+              <p>
+                Oyster, Milky and Button are three mushroom varieties featured
+                in our product collection. Each has its own appearance, texture
+                and culinary uses.
+              </p>
+              <button data-enquire="Mushroom Varieties Information">
+                Ask us more <i data-lucide="arrow-up-right"></i>
+              </button>
+            </article>
+            <article class="knowledge-card reveal">
+              <i data-lucide="sprout"></i><span>02 / CULTIVATION</span>
+              <h3>What is mushroom spawn?</h3>
+              <p>
+                Mushroom spawn is the growing material used to introduce
+                mushroom mycelium into a suitable cultivation substrate. Ask us
+                about available spawn varieties.
+              </p>
+              <button data-enquire="Mushroom Spawn Information">
+                Ask us more <i data-lucide="arrow-up-right"></i>
+              </button>
+            </article>
+            <article class="knowledge-card reveal">
+              <i data-lucide="package"></i><span>03 / GROWING KITS</span>
+              <h3>Can beginners explore mushroom growing kits?</h3>
+              <p>
+                Growing kits can be a convenient starting point for learning
+                about mushroom cultivation. Contact us to check the kit options
+                currently available.
+              </p>
+              <button data-enquire="Mushroom Growing Kit Information">
+                Ask us more <i data-lucide="arrow-up-right"></i>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 CTA -->
+      <section class="cta-section">
+        <div class="page-width cta-inner reveal">
+          <div class="eyebrow light">
+            <span class="eyebrow-line"></span> LET'S TALK MUSHROOMS
+          </div>
+          <h2>Have a product in mind?<br /><em>Let's talk.</em></h2>
+          <p>
+            Ask us about fresh mushrooms, spawn and growing kits. We are one
+            message away.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button button-lime"
+              href="https://wa.me/917061433010?text=Hello%20Priya%20Mushroom%20Farm%2C%20I%20would%20like%20product%20details."
+              target="_blank"
+              rel="noopener"
+              ><i data-lucide="message-circle"></i> WhatsApp Enquiry</a
+            ><a class="button button-outline" href="tel:+917061433010"
+              ><i data-lucide="phone"></i> Call the Farm</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 12 FAQ -->
+      <section class="section section-white" id="faq">
+        <div class="page-width faq-layout">
+          <div class="reveal-left">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> FREQUENTLY ASKED QUESTIONS
+            </div>
+            <h2 class="section-title">A few things you may <em>wonder.</em></h2>
+            <p>
+              Can't find what you're looking for? Contact us directly and we'll
+              help with your enquiry.
+            </p>
+            <a class="text-link" href="#contact"
+              >Ask another question <i data-lucide="arrow-up-right"></i
+            ></a>
+          </div>
+          <div class="faq-list reveal-right">
+            <details open>
+              <summary>Which mushroom varieties do you offer?</summary>
+              <p>
+                Our product collection features Oyster, Milky and Button
+                Mushrooms. Please contact us to confirm current availability.
+              </p>
+            </details>
+            <details>
+              <summary>Do you provide mushroom spawn?</summary>
+              <p>
+                We feature Oyster, Milky and Button Mushroom Spawn. Contact us
+                for current availability and pricing.
+              </p>
+            </details>
+            <details>
+              <summary>How can I enquire about product prices?</summary>
+              <p>
+                Use any Enquire button on this website. It opens WhatsApp with a
+                prepared message that you can review and send.
+              </p>
+            </details>
+            <details>
+              <summary>Are mushroom growing kits available?</summary>
+              <p>
+                Contact Priya Mushroom Farm to ask about the growing kit options
+                currently available.
+              </p>
+            </details>
+            <details>
+              <summary>How can I contact the farm?</summary>
+              <p>Call or WhatsApp us at +91 70614 33010.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13 Contact -->
+      <section class="section contact-section" id="contact">
+        <div class="page-width contact-layout">
+          <div class="contact-copy reveal-left">
+            <div class="eyebrow light">
+              <span class="eyebrow-line"></span> CONTACT PRIYA MUSHROOM FARM
+            </div>
+            <h2 class="section-title">Let's start a <em>conversation.</em></h2>
+            <p>
+              For product availability, pricing or general questions, send us an
+              enquiry or call directly.
+            </p>
+            <a class="contact-detail" href="tel:+917061433010"
+              ><span><i data-lucide="phone"></i></span
+              ><span><small>CALL US</small><b>+91 70614 33010</b></span></a
+            ><a
+              class="contact-detail"
+              href="https://wa.me/917061433010"
+              target="_blank"
+              rel="noopener"
+              ><span><i data-lucide="message-circle"></i></span
+              ><span><small>WHATSAPP</small><b>Chat with our farm</b></span></a
+            >
+          </div>
+          <form class="contact-form reveal-right" id="enquiryForm">
+            <h3>Send an enquiry</h3>
+            <p>Your details will be used to prepare a WhatsApp message.</p>
+            <label for="customerName">Your name</label
+            ><input
+              id="customerName"
+              name="name"
+              maxlength="80"
+              required
+              placeholder="Enter your name"
+            /><label for="customerProduct">Product of interest</label
+            ><select id="customerProduct" name="product" required>
+              <option value="">Choose a product</option>
+              <option>Oyster Mushroom</option>
+              <option>Milky Mushroom</option>
+              <option>Button Mushroom</option>
+              <option>Oyster Mushroom Spawn</option>
+              <option>Milky Mushroom Spawn</option>
+              <option>Button Mushroom Spawn</option>
+              <option>Mushroom Growing Kit</option>
+              <option>General Enquiry</option></select
+            ><label for="customerMessage">Your message</label
+            ><textarea
+              id="customerMessage"
+              name="message"
+              maxlength="1000"
+              rows="4"
+              required
+              placeholder="Tell us what you would like to know"
+            ></textarea
+            ><button class="button button-dark form-submit" type="submit">
+              Continue on WhatsApp <i data-lucide="arrow-up-right"></i></button
+            ><small class="form-note"
+              >No online payment or backend is used. You review and send the
+              message in WhatsApp.</small
+            >
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 14 Footer -->
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#home"
+            ><img src="assets/priya-mushroom-farm-logo.png" alt="" /><span
+              ><b>Priya</b><small>MUSHROOM FARM</small></span
+            ></a
+          >
+          <p>
+            Fresh mushrooms, mushroom spawn and growing kits. Discover our
+            collection and connect with us.
+          </p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#about">Our Story</a><a href="#products">Products</a
+          ><a href="#cultivation">Cultivation</a><a href="#gallery">Gallery</a>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <a href="#products">Fresh Mushrooms</a
+          ><a href="#products">Mushroom Spawn</a
+          ><a href="#products">Growing Kits</a><a href="#faq">FAQs</a>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <a href="tel:+917061433010">+91 70614 33010</a
+          ><a href="https://wa.me/917061433010">WhatsApp</a
+          ><a href="#contact">Send an enquiry</a>
+        </div>
+      </div>
+      <div class="page-width footer-bottom">
+        <span
+          >© <span id="year"></span> Priya Mushroom Farm. All rights
+          reserved.</span
+        ><a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close image"
+      >
+        <i data-lucide="x"></i></button
+      ><img id="lightboxImage" src="" alt="Expanded gallery image" />
+    </div>
+
+    <!-- Floating actions -->
+    <div class="floating-actions">
+      <a
+        class="float-call"
+        href="tel:+917061433010"
+        aria-label="Call Priya Mushroom Farm"
+        ><i data-lucide="phone"></i></a
+      ><a
+        class="float-wa"
+        href="https://wa.me/917061433010"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp Priya Mushroom Farm"
+        ><i data-lucide="message-circle"></i
+      ></a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
